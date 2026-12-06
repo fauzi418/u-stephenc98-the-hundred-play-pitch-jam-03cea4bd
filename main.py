@@ -27,16 +27,20 @@ PITCH = (
 
 MAX_CHARS = 800
 MAX_WORDS = 120
+MIN_CHARS = 1
 
 
 def main() -> None:
     text = PITCH.strip()
-    if not 1 <= len(text) <= MAX_CHARS:
+    if not MIN_CHARS <= len(text) <= MAX_CHARS:
         raise SystemExit(
-            f"pitch is {len(text)} characters, must be 1-{MAX_CHARS}"
+            f"pitch is {len(text)} characters, must be {MIN_CHARS}-{MAX_CHARS}"
         )
-    if len(text.split("\n")) != 4:
+    lines = text.split("\n")
+    if len(lines) != 4:
         raise SystemExit("pitch must be exactly four lines")
+    if any(not line.strip() for line in lines):
+        raise SystemExit("pitch must not contain a blank line")
     if len(text.split()) > MAX_WORDS:
         raise SystemExit(f"pitch is over {MAX_WORDS} words")
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
