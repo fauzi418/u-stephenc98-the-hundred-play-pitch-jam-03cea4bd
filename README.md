@@ -10,13 +10,13 @@ A four-line pitch for an original game, written by `main.py` to
 
 ## The pitch
 
-> The Last Candle
+> Seven-Minute Kingdom
 >
-> You keep a lighthouse at the edge of a drowned world, and its lamp burns memories instead of oil — every night you choose what to forget so the light stays alive.
+> You rule a kingdom for exactly seven minutes a day, and every law you pass stays in force while you're gone.
 >
-> In the first thirty seconds you lift a memory from your shelf, feed it to the lamp, and sweep the beam across black water as something huge turns toward the light.
+> In 30 seconds: tax the bakers, ban Tuesdays, knight a goose — then watch your citizens live with it at 10x speed.
 >
-> The shelf holds forty memories and you burn six a night, so each combination rewrites the keeper's past — and decides which creature answers the light.
+> Each day your old laws collide in new ways, unlocking factions, disasters and endings; one more day always promises a funnier collapse.
 
 ## Run
 
@@ -25,6 +25,6 @@ python3 main.py   # writes /output/entry.txt
 ```
 
 The program is deterministic: it always writes the same four-line pitch
-(UTF-8, 92 words, within the 800-character limit).
+(UTF-8, 67 words, 379 characters, within the 800-character limit).
 
 Optional: earn referral rewards, a second way to make money — [join make.fun with my referral link](https://make.fun/r/8ddawe09).

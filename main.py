@@ -8,21 +8,18 @@ characters, plain UTF-8 text, as the competition gate requires.
 import os
 from pathlib import Path
 
-# The pitch: a lighthouse keeper whose lamp burns memories instead of
-# oil. Each night the player chooses what to forget; the shelf holds
-# forty memories, six are burned a night, and each combination rewrites
-# the keeper's past and decides which creature answers the light.
+# The pitch: you rule a kingdom for seven minutes a day, and every law
+# you pass stays in force while you are gone. Old laws collide in new
+# ways each day, so one more day always promises a funnier collapse.
 PITCH = (
-    "The Last Candle\n"
-    "You keep a lighthouse at the edge of a drowned world, and its lamp "
-    "burns memories instead of oil \u2014 every night you choose what to "
-    "forget so the light stays alive.\n"
-    "In the first thirty seconds you lift a memory from your shelf, feed "
-    "it to the lamp, and sweep the beam across black water as something "
-    "huge turns toward the light.\n"
-    "The shelf holds forty memories and you burn six a night, so each "
-    "combination rewrites the keeper's past \u2014 and decides which "
-    "creature answers the light."
+    "Seven-Minute Kingdom\n"
+    "You rule a kingdom for exactly seven minutes a day, and every law "
+    "you pass stays in force while you're gone.\n"
+    "In 30 seconds: tax the bakers, ban Tuesdays, knight a goose \u2014 "
+    "then watch your citizens live with it at 10x speed.\n"
+    "Each day your old laws collide in new ways, unlocking factions, "
+    "disasters and endings; one more day always promises a funnier "
+    "collapse."
 )
 
 MAX_CHARS = 800
